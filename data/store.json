@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "materi": "Pengertian negosiasi",
+      "pertanyaan": "Negosiasi merupakan proses komunikasi antara dua pihak atau lebih yang bertujuan untuk ....",
+      "opsi": {
+        "A": "memenangkan perdebatan dengan berbagai cara",
+        "B": "menyampaikan pendapat tanpa menerima tanggapan",
+        "C": "mencapai kesepakatan yang menguntungkan pihak-pihak yang terlibat",
+        "D": "mempertahankan pendapat masing-masing tanpa kompromi",
+        "E": "membuktikan bahwa pendapat sendiri paling benar"
+      },
+      "kunci": "C",
+      "pembahasan": "Tujuan utama negosiasi adalah mencapai kesepakatan bersama yang saling menguntungkan (win-win solution) bagi seluruh pihak yang terlibat."
+    },
+    {
+      "id": 2,
+      "materi": "Struktur orientasi",
+      "pertanyaan": "Bagian struktur negosiasi yang ditunjukkan dalam ilustrasi tersebut adalah ....",
+      "stimulus": {
+        "tipe": "ilustrasi",
+        "judul": "Perhatikan ilustrasi berikut!",
+        "teks": "Seorang siswa ingin mengajukan izin kepada guru untuk menggunakan aula sekolah sebagai tempat kegiatan pentas seni. Siswa tersebut menyampaikan maksud dan tujuan kegiatannya sebelum melakukan pembicaraan lebih lanjut."
+      },
+      "opsi": {
+        "A": "Orientasi",
+        "B": "Pengajuan",
+        "C": "Penawaran",
+        "D": "Persetujuan",
+        "E": "Penutup"
+      },
+      "kunci": "A",
+      "pembahasan": "Orientasi merupakan bagian pembuka negosiasi yang berisi sapaan atau penyampaian maksud dan tujuan awal sebelum masuk ke pokok pengajuan."
+    },
+    {
+      "id": 3,
+      "materi": "Struktur penawaran",
+      "pertanyaan": "Kutipan tersebut menunjukkan bagian struktur negosiasi berupa ....",
+      "stimulus": {
+        "tipe": "dialog",
+        "judul": "Perhatikan kutipan dialog berikut!",
+        "baris": [
+          {
+            "penutur": "Pembeli",
+            "ucapan": "“Bu, harga tas ini Rp150.000, ya?”"
+          },
+          {
+            "penutur": "Penjual",
+            "ucapan": "“Iya, benar, Kak.”"
+          },
+          {
+            "penutur": "Pembeli",
+            "ucapan": "“Boleh kurang menjadi Rp120.000? Kalau cocok, saya langsung beli.”"
+          }
+        ]
+      },
+      "opsi": {
+        "A": "Orientasi",
+        "B": "Pengajuan",
+        "C": "Penawaran",
+        "D": "Persetujuan",
+        "E": "Penutup"
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat 'Boleh kurang menjadi Rp120.000?' menunjukkan proses tawar-menawar harga, yaitu inti dari struktur penawaran."
+    },
+    {
+      "id": 4,
+      "materi": "Ciri-ciri negosiasi",
+      "pertanyaan": "Salah satu ciri utama teks negosiasi adalah ....",
+      "opsi": {
+        "A": "Mengandung konflik yang harus diselesaikan dengan kekerasan",
+        "B": "Melibatkan pihak-pihak yang memiliki kepentingan berbeda",
+        "C": "Menggunakan bahasa yang bersifat memerintah",
+        "D": "Bertujuan menjatuhkan pihak lain",
+        "E": "Berisi cerita khayalan yang menghibur pembaca"
+      },
+      "kunci": "B",
+      "pembahasan": "Negosiasi muncul karena adanya perbedaan kepentingan atau kebutuhan antar pihak yang kemudian dicari titik temunya melalui dialog santun."
+    },
+    {
+      "id": 5,
+      "materi": "Strategi negosiasi",
+      "pertanyaan": "Strategi negosiasi yang digunakan penjual adalah ....",
+      "stimulus": {
+        "tipe": "dialog",
+        "judul": "Perhatikan dialog berikut!",
+        "baris": [
+          {
+            "penutur": "Pembeli",
+            "ucapan": "“Bagaimana kalau harganya Rp80.000 saja?”"
+          },
+          {
+            "penutur": "Penjual",
+            "ucapan": "“Maaf, Kak. Harga tersebut belum bisa saya berikan. Bagaimana kalau Rp90.000?”"
+          }
+        ]
+      },
+      "opsi": {
+        "A": "Menghindari pembicaraan",
+        "B": "Memberikan ancaman",
+        "C": "Mengajukan penawaran balik",
+        "D": "Mengakhiri negosiasi secara sepihak",
+        "E": "Menolak seluruh permintaan pembeli"
+      },
+      "kunci": "C",
+      "pembahasan": "Penjual menolak harga Rp80.000 secara halus lalu mengusulkan harga baru Rp90.000 sebagai strategi penawaran balik (counter-offer)."
+    },
+    {
+      "id": 6,
+      "materi": "Bahasa persuasif",
+      "pertanyaan": "Kalimat berikut yang menunjukkan penggunaan bahasa persuasif dalam negosiasi adalah ....",
+      "opsi": {
+        "A": "“Saya tidak peduli dengan pendapat Anda.”",
+        "B": "“Pokoknya, harga ini tidak bisa ditawar!”",
+        "C": "“Sebaiknya kita mempertimbangkan pilihan ini agar kedua pihak mendapatkan keuntungan.”",
+        "D": "“Keputusan saya tidak boleh dibantah.”",
+        "E": "“Kalau tidak setuju, silakan pergi!”"
+      },
+      "kunci": "C",
+      "pembahasan": "Bahasa persuasif bersifat membujuk secara halus dan menekankan manfaat bersama (kata 'sebaiknya' dan 'kedua pihak mendapatkan keuntungan')."
+    },
+    {
+      "id": 7,
+      "materi": "Struktur persetujuan",
+      "pertanyaan": "Bagian struktur negosiasi yang ditunjukkan oleh kalimat terakhir adalah ....",
+      "stimulus": {
+        "tipe": "dialog",
+        "judul": "Perhatikan dialog berikut!",
+        "baris": [
+          {
+            "penutur": "Ketua OSIS",
+            "ucapan": "“Kami ingin meminjam lapangan sekolah untuk kegiatan olahraga hari Sabtu.”"
+          },
+          {
+            "penutur": "Wakil Kepala Sekolah",
+            "ucapan": "“Boleh, tetapi kegiatan harus selesai sebelum pukul 12.00.”"
+          },
+          {
+            "penutur": "Ketua OSIS",
+            "ucapan": "“Baik, kami setuju dengan ketentuan tersebut.”"
+          }
+        ]
+      },
+      "opsi": {
+        "A": "Orientasi",
+        "B": "Pengajuan",
+        "C": "Penawaran",
+        "D": "Persetujuan",
+        "E": "Penutup"
+      },
+      "kunci": "D",
+      "pembahasan": "Ungkapan 'Baik, kami setuju dengan ketentuan tersebut' menandai terjadinya kesepakatan atau persetujuan kedua belah pihak."
+    },
+    {
+      "id": 8,
+      "materi": "Sikap dalam negosiasi",
+      "pertanyaan": "Dalam proses negosiasi, sikap yang sebaiknya ditunjukkan oleh setiap pihak adalah ....",
+      "opsi": {
+        "A": "Egois dan memaksakan kehendak",
+        "B": "Terbuka, santun, dan menghargai pendapat orang lain",
+        "C": "Keras kepala dalam mempertahankan pendapat",
+        "D": "Mengutamakan keuntungan pribadi",
+        "E": "Mengabaikan kepentingan pihak lain"
+      },
+      "kunci": "B",
+      "pembahasan": "Negosiasi yang efektif membutuhkan sikap terbuka, santun, mau mendengarkan, dan menghargai sudut pandang lawan bicara."
+    },
+    {
+      "id": 9,
+      "materi": "Kaidah kebahasaan",
+      "pertanyaan": "Kalimat tersebut menggunakan kaidah kebahasaan berupa ....",
+      "stimulus": {
+        "tipe": "kutipan",
+        "judul": "Perhatikan kalimat berikut!",
+        "teks": "“Apakah Bapak bersedia memberikan potongan harga apabila kami membeli dalam jumlah banyak?”"
+      },
+      "opsi": {
+        "A": "Kalimat perintah",
+        "B": "Kalimat berita",
+        "C": "Kalimat tanya",
+        "D": "Kalimat seruan",
+        "E": "Kalimat larangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Penggunaan kata tanya 'Apakah' dan tanda tanya (?) di akhir kalimat menandakan kalimat tanya (interogatif) yang sopan dalam negosiasi."
+    },
+    {
+      "id": 10,
+      "materi": "Penerapan negosiasi",
+      "pertanyaan": "Tindakan paling tepat yang sebaiknya dilakukan siswa adalah ....",
+      "stimulus": {
+        "tipe": "ilustrasi",
+        "judul": "Perhatikan situasi berikut!",
+        "teks": "Seorang siswa ingin mengusulkan perubahan jadwal kegiatan ekstrakurikuler kepada pembina. Namun, pembina memiliki pertimbangan lain karena jadwal tersebut berbenturan dengan kegiatan sekolah."
+      },
+      "opsi": {
+        "A": "Memaksakan jadwal yang telah dibuatnya",
+        "B": "Membatalkan kegiatan tanpa berdiskusi",
+        "C": "Menyampaikan alasan dengan santun dan mencari alternatif jadwal bersama",
+        "D": "Menyalahkan pembina karena tidak menyetujui usulannya",
+        "E": "Mengabaikan keputusan pembina dan tetap menjalankan kegiatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Penerapan prinsip negosiasi yang tepat adalah menyampaikan alasan secara santun serta bermusyawarah mencari solusi alternatif yang tidak berbenturan."
+    }
+  ],
+  "submissions": [],
+  "settings": {
+    "durasiDetik": 600,
+    "kkm": 75,
+    "teacherPin": "1234",
+    "namaGuru": "Guru Bahasa Indonesia",
+    "sekolah": "SMA/SMK Kelas X",
+    "acakSoal": false
+  }
+}

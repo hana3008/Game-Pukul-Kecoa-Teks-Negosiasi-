@@ -1,0 +1,6 @@
+{
+  "name": "Tangkap Kecoak Kuis — Teks Negosiasi Kelas X",
+  "description": "Aplikasi penilaian interaktif Bahasa Indonesia Kelas X materi Teks Negosiasi dengan permainan mengetuk kecoak, pencatatan waktu, papan peringkat, dan rekap nilai guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

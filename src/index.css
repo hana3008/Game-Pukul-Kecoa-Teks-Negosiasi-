@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tiled-arena {
+  background-color: #f1ede4;
+  background-image:
+    linear-gradient(to right, rgba(180, 170, 152, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(180, 170, 152, 0.35) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+@keyframes roach-wiggle {
+  0%, 100% {
+    transform: rotate(-3deg) scale(1);
+  }
+  50% {
+    transform: rotate(3deg) scale(1.03);
+  }
+}
+
+@keyframes swat-impact {
+  0% {
+    transform: translate(-50%, -50%) scale(0.55) rotate(-18deg);
+    opacity: 1;
+  }
+  45% {
+    transform: translate(-50%, -50%) scale(1.08) rotate(8deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(0.92) rotate(0deg);
+    opacity: 0;
+  }
+}
+
+@keyframes float-up-pop {
+  0% {
+    transform: translate(-50%, 0) scale(0.85);
+    opacity: 0;
+  }
+  20% {
+    transform: translate(-50%, -10px) scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -44px) scale(1);
+    opacity: 0;
+  }
+}
+
+.animate-roach-wiggle {
+  animation: roach-wiggle 0.24s ease-in-out infinite;
+}
+
+.animate-swat-impact {
+  animation: swat-impact 0.34s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-float-up-pop {
+  animation: float-up-pop 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-roach-wiggle {
+    animation: none;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
